@@ -1,0 +1,47 @@
+{
+  "payload_offset": 192,
+  "payload_address": 131328,
+  "crc_initial": 4024,
+  "regions": [
+    {
+      "offset": 13032,
+      "original": "ffff",
+      "replacement": "4104"
+    },
+    {
+      "offset": 13520,
+      "original": "ffff",
+      "replacement": "1f00"
+    },
+    {
+      "offset": 12942,
+      "original": "ffff",
+      "replacement": "4006"
+    },
+    {
+      "offset": 13430,
+      "original": "ffff",
+      "replacement": "0500"
+    },
+    {
+      "offset": 12956,
+      "original": "ffff",
+      "replacement": "4706"
+    },
+    {
+      "offset": 13444,
+      "original": "ffff",
+      "replacement": "1f00"
+    },
+    {
+      "offset": 700002,
+      "original": "3a06a81c8100",
+      "replacement": "87075e2f0000"
+    },
+    {
+      "offset": 1170880,
+      "original": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "replacement": "3a06a81c8100031efcff631701003b170100e011ea6d3b170500e2170d00c2160080fa653c16c0f9e011f20d6712d2053c16bffbe011da5d3b170500821709006812fa55800710003b170500821709006612fa4d23170100031e04008007040026066479820086370100e031a23d2436ef90233e0300b9ff225be051ca35a3ef0300fdee1400dae97d0700007d0702003b3f0500483a3d360c000842beffb8dc7de70e007d0710003b3f09003d3604000842beffa2dcb807fcd20000000000000000000000000000000000000000000000000000000000000000000000000000b807d2d2b807c4d2000000000000000023170100031e0400b807b0cf00000000"
+    }
+  ]
+}

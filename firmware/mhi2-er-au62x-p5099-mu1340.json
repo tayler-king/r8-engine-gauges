@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "id": "mhi2-er-au62x-p5099-mu1340",
+  "train": "MHI2_ER_AU62x_P5099",
+  "mu": "1340",
+  "variant": "FM2-H-TNDL-EU-AU-MSS",
+  "qnx": "6.5.0",
+  "cpu": "ARMv7 EABI5 softfp",
+  "java_sources": ["java/mu1340"],
+  "hmi_jxe": {
+    "bytes": 60653771,
+    "sha256": "37bae12b33626d6f197409f0987f29363ab4ac59ed32bfed4612fff3a12501b9"
+  },
+  "hmi_launcher": {
+    "bytes": 15056,
+    "sha256": "88d142fb2dd6d79fbb72f5cc92bd63fd725d5ec6b0efb4cd6a95051f40d0943f"
+  },
+  "system_image": {
+    "bytes": 2097152,
+    "sha256": "588350d04c25732bc4f0cd2c4930622f3b2b82b9630b93ca1d8de73932496d7c"
+  },
+  "boot_anchor": "sh /etc/boot/startup.sh\n",
+  "toolchains": {
+    "c_image": "qnx65-armv7-toolchain:8.5",
+    "gcc": "8.5.0",
+    "assembler": "2.38",
+    "toolchain_source": "https://github.com/luka-dev/qnx65-armv7-toolchain",
+    "toolchain_commit": "baa45224f18ae6b13c2e9c77c6663bb8181eb6a1",
+    "java_image": "eclipse-temurin:8-jdk",
+    "java_target": "1.4",
+    "ecj": {
+      "bytes": 2440899,
+      "sha256": "9cddda75f4a1b4469e73f44e7b61a3e897d0f657df4797f9106ffe88c4eeade0",
+      "version": "4.6.1"
+    }
+  },
+  "files": {
+    "/mnt/system/etc/boot/boot.sh": {
+      "source": "system/etc/boot/boot.sh",
+      "bytes": 1204,
+      "sha256": "f91c0dab8f6166f4102d2edde5394ac81921201de30f3ac9c64f349621f7267f"
+    }
+  },
+  "hmi_classes": {
+    "de/audi/tghu/terminalmode/hmi/Activator.class": "2af04f2c17d40180c559c9a46d20668bf4a92a413ae013d5d60be1afc79a882d"
+  },
+  "ioc": {
+    "session_namespace": "r8g-p5099-mu1340",
+    "application_bytes": 1171392,
+    "stock_sha256": "a3707f15d4eb46054d20f995ef41c71bb664fe9e5cf987c7f2938fb818320451",
+    "patched_sha256": "462850f9ba7f3bf7a6ab909e70ace240fc21b9d1e82b2e1802e471ad93dbbd3a",
+    "recipe": "firmware/mhi2-er-au62x-p5099-mu1340.ioc.json",
+    "updater_path": "/usr/apps/mib2_ioc_flash",
+    "updater_bytes": 43495,
+    "updater_sha256": "8fed10edeb631e4c3b4d37c18b103709bd6fc4f459a701f6b2168105f52f211a",
+    "version_application": "IOC|Main|32|App|9262",
+    "version_bootloader": "IOC|Main|32|Bolo|211",
+    "application_version": "9262",
+    "bootloader_version": "211",
+    "freshness_ms": 1000,
+    "reader_start_max_seconds": 20,
+    "program_min_seconds": 10,
+    "program_max_seconds": 90,
+    "car_path": "/bin/car",
+    "car_bytes": 1654633,
+    "car_sha256": "f97e32e7602ea573c43769c45280bad3460187c1bde98894f0843ab0192c7f0c",
+    "car_script_sha256": "efbf850d8a7d5bd8c1d0491bead3df3c68c42212a6006e5ce02fa89a82ec0793",
+    "rcc_version_sha256": "583c363edb3bfebe682ffdb41c0888b03f24ac80b276278a755b15c97b876297",
+    "rcc_starter_sha256": "3fc64dfca09db39fe1f860e95bdfb83dcf11c9c3df447fda5c6457467990180c"
+  }
+}

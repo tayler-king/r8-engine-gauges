@@ -1,0 +1,10 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+
+R8 engine gauges
+Copyright (C) 2026 the project contributors.
+
+Project-authored source and build scripts are licensed GPL-3.0-or-later.
+See LICENSE.
+
+OEM firmware, authentication material, QNX SDKs and original HMI/J9 class
+libraries are not included or relicensed by this project.

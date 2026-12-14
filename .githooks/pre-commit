@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+root=$(git rev-parse --show-toplevel)
+if [ ! -x "$root/.venv-format/bin/python" ]; then
+  echo "Install the formatting dependencies as described in README.md." >&2
+  exit 1
+fi
+exec "$root/.venv-format/bin/python" "$root/tools/format.py" --check
